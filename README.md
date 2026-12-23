@@ -2,7 +2,6 @@
 
 University of East London | 2026–27
 
-AI-assisted lab study solutions for Weeks 2–9, including the optional Week 5 lab, and the unchanged submitted coursework. Week 1 was intentionally omitted.
 
 ## Labs
 
@@ -20,12 +19,6 @@ AI-assisted lab study solutions for Weeks 2–9, including the optional Week 5 l
 
 ## Coursework
 
-[Original submission](coursework/113_CN7031.html) (unchanged).
+[Original submission](coursework/113_CN7031.html) 
 
-## Run
 
-Open each notebook in Google Colab, upload the indicated datasets, then run all cells in a fresh CPU runtime. The repository contains nine notebooks with exercise code filled in. See [validation](VALIDATION.md) for the actual checks and limitations. The oversized GHTorrent log is not included.
-
-## Attribution and sharing
-
-The university teaching material retains its original attribution. The added solutions are AI-assisted study code, not evidence of independently completed or executed labs. Keep this repository private unless you have permission to share course materials, datasets and assessment files.
