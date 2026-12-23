@@ -1,0 +1,12 @@
+.ipynb_checkpoints/
+__pycache__/
+.env
+*.log
+ghtorrent-logs.txt.gz
+access_log_NASA
+NASA_access_log_Jul95.gz
+kdd_csv/
+kdd_json/
+kdd_parquet/
+kdd_partitioned/
+metastore_db/
